@@ -16,7 +16,7 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer className="bg-charcoal-deep text-white/70">
-      <div className="mx-auto max-w-7xl px-5 pb-10 pt-16 sm:px-8 lg:pt-20">
+      <div className="mx-auto max-w-7xl px-5 pb-24 pt-16 sm:px-8 sm:pb-10 lg:pt-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Link to="/" className="flex items-center gap-3">

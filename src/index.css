@@ -51,6 +51,16 @@ body {
   vertical-align: middle;
 }
 
+@media (max-width: 640px) {
+  .eyebrow {
+    letter-spacing: 0.18em;
+  }
+  .eyebrow::before {
+    width: 1.5rem;
+    margin-right: 0.6rem;
+  }
+}
+
 h1,
 h2,
 h3,

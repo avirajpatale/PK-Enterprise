@@ -6,18 +6,22 @@ import { useEffect, useRef, useState } from 'react';
 const slides = [
   {
     src: '/images/hd/hero-1.webp',
+    mobile: '/images/hd/hero-1m.webp',
     alt: 'Bright premium living room with arched steel windows and chandelier',
   },
   {
     src: '/images/hd/hero-2.webp',
+    mobile: '/images/hd/hero-2m.webp',
     alt: 'Home office interior with deep green feature wall and gallery frames',
   },
   {
     src: '/images/hd/hero-3.webp',
+    mobile: '/images/hd/hero-3m.webp',
     alt: 'Elegant white living room with modern chandelier and coffered ceiling',
   },
   {
     src: '/images/hd/hero-4.webp',
+    mobile: '/images/hd/hero-4m.webp',
     alt: 'Warm living room with green accent wall and tan leather sofa',
   },
 ];
@@ -44,21 +48,28 @@ export default function Hero() {
     <section ref={ref} className="relative flex min-h-[100svh] items-center overflow-hidden bg-charcoal">
       <motion.div style={{ y: imgY }} className="absolute inset-0">
         {slides.map((s, i) => (
-          <motion.img
+          <motion.div
             key={s.src}
-            src={s.src}
-            alt={i === active ? s.alt : ''}
-            aria-hidden={i !== active}
-            className="absolute inset-0 h-[115%] w-full object-cover"
+            className="absolute inset-0"
             initial={false}
             animate={{
               opacity: i === active ? 1 : 0,
               scale: i === active && !reduce ? 1 : 1.04,
             }}
             transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-            loading={i === 0 ? 'eager' : 'lazy'}
-            fetchPriority={i === 0 ? 'high' : 'auto'}
-          />
+            aria-hidden={i !== active}
+          >
+            <picture>
+              <source media="(max-width: 640px)" srcSet={s.mobile} />
+              <img
+                src={s.src}
+                alt={i === active ? s.alt : ''}
+                className="h-[115%] w-full object-cover"
+                loading={i === 0 ? 'eager' : 'lazy'}
+                fetchPriority={i === 0 ? 'high' : 'auto'}
+              />
+            </picture>
+          </motion.div>
         ))}
       </motion.div>
       <div className="absolute inset-0 bg-gradient-to-r from-charcoal/90 via-charcoal/60 to-charcoal/25" />
