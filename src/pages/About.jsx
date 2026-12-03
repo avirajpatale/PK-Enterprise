@@ -18,7 +18,7 @@ export default function About() {
       <PageHero
         eyebrow="About PK Enterprises"
         title="A Dry Construction Contractor Built on Craft"
-        image="/images/gfalse8.webp"
+        image="/images/hd/hero-about.webp"
         crumb="About Us"
       />
 
@@ -27,8 +27,8 @@ export default function About() {
           <Reveal className="relative order-2 lg:order-1">
             <div className="img-frame aspect-[4/3]">
               <img
-                src="/images/dryw6.webp"
-                alt="Glass and drywall partition office space completed by PK Enterprises"
+                src="/images/hd/gal-office.webp"
+                alt="PK Enterprises design and execution team at work"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />

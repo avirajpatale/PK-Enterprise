@@ -10,16 +10,16 @@ export default function AboutSection() {
         <Reveal className="relative">
           <div className="img-frame aspect-[4/5] max-h-[560px] w-full">
             <img
-              src="/images/gfalse13.webp"
-              alt="Warm residential interior with wooden strip false ceiling completed by PK Enterprises"
+              src="/images/hd/about-main.webp"
+              alt="Warm premium lounge interior with tall windows designed by PK Enterprises"
               className="h-full w-full object-cover"
               loading="lazy"
             />
           </div>
           <div className="absolute -bottom-8 -right-4 hidden w-52 border-[10px] border-white shadow-lift sm:block lg:-right-8 lg:w-64">
             <img
-              src="/images/gpop1.webp"
-              alt="Tray ceiling with warm cove lighting"
+              src="/images/hd/about-alt.webp"
+              alt="Reading corner with styled shelving and warm tones"
               className="aspect-square w-full object-cover"
               loading="lazy"
             />

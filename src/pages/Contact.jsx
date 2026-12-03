@@ -31,7 +31,7 @@ export default function Contact() {
       <PageHero
         eyebrow="Contact Us"
         title="Let's Talk About Your Space"
-        image="/images/d2.webp"
+        image="/images/hd/hero-contact.webp"
         crumb="Contact"
       />
 

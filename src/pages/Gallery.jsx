@@ -19,7 +19,7 @@ export default function Gallery() {
       <PageHero
         eyebrow="Gallery"
         title="Our Work in Pictures"
-        image="/images/gfalse10.webp"
+        image="/images/hd/hero-gallery.webp"
         crumb="Gallery"
       />
 

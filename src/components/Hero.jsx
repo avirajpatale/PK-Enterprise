@@ -1,10 +1,32 @@
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+
+const slides = [
+  {
+    src: '/images/hd/hero-1.webp',
+    alt: 'Bright premium living room with arched steel windows and chandelier',
+  },
+  {
+    src: '/images/hd/hero-2.webp',
+    alt: 'Home office interior with deep green feature wall and gallery frames',
+  },
+  {
+    src: '/images/hd/hero-3.webp',
+    alt: 'Elegant white living room with modern chandelier and coffered ceiling',
+  },
+  {
+    src: '/images/hd/hero-4.webp',
+    alt: 'Warm living room with green accent wall and tan leather sofa',
+  },
+];
+
+const SLIDE_MS = 5500;
 
 export default function Hero() {
   const reduce = useReducedMotion();
+  const [active, setActive] = useState(0);
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -12,21 +34,35 @@ export default function Hero() {
   });
   const imgY = useTransform(scrollYProgress, [0, 1], ['0%', reduce ? '0%' : '18%']);
 
+  useEffect(() => {
+    if (reduce) return;
+    const t = setInterval(() => setActive((i) => (i + 1) % slides.length), SLIDE_MS);
+    return () => clearInterval(t);
+  }, [reduce]);
+
   return (
     <section ref={ref} className="relative flex min-h-[100svh] items-center overflow-hidden bg-charcoal">
       <motion.div style={{ y: imgY }} className="absolute inset-0">
-        <motion.img
-          src="/images/gb1-hero.webp"
-          alt="Premium corridor interior with designer gypsum false ceiling and linear lighting by PK Enterprises"
-          className="h-[115%] w-full object-cover"
-          initial={reduce ? false : { scale: 1.08 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 2.2, ease: [0.22, 1, 0.36, 1] }}
-          fetchPriority="high"
-        />
+        {slides.map((s, i) => (
+          <motion.img
+            key={s.src}
+            src={s.src}
+            alt={i === active ? s.alt : ''}
+            aria-hidden={i !== active}
+            className="absolute inset-0 h-[115%] w-full object-cover"
+            initial={false}
+            animate={{
+              opacity: i === active ? 1 : 0,
+              scale: i === active && !reduce ? 1 : 1.04,
+            }}
+            transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+            loading={i === 0 ? 'eager' : 'lazy'}
+            fetchPriority={i === 0 ? 'high' : 'auto'}
+          />
+        ))}
       </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/70 to-charcoal/30" />
-      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-charcoal/30" />
+      <div className="absolute inset-0 bg-gradient-to-r from-charcoal/90 via-charcoal/60 to-charcoal/25" />
+      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-charcoal/25" />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-28 pt-36 sm:px-8">
         <motion.p
@@ -77,6 +113,32 @@ export default function Hero() {
           >
             EXPLORE OUR PROJECTS
           </Link>
+        </motion.div>
+
+        <motion.div
+          initial={reduce ? false : { opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2, duration: 0.8 }}
+          className="mt-14 flex items-center gap-2.5"
+          role="tablist"
+          aria-label="Hero slides"
+        >
+          {slides.map((s, i) => (
+            <button
+              key={s.src}
+              role="tab"
+              aria-selected={i === active}
+              aria-label={`Slide ${i + 1}`}
+              onClick={() => setActive(i)}
+              className="group py-1"
+            >
+              <span
+                className={`block h-[3px] rounded-full transition-all duration-500 ${
+                  i === active ? 'w-10 bg-copper' : 'w-5 bg-white/35 group-hover:bg-white/60'
+                }`}
+              />
+            </button>
+          ))}
         </motion.div>
       </div>
 

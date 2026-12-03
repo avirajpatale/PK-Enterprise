@@ -5,8 +5,8 @@ export const services = [
     tagline: 'Dry Construction Systems',
     description:
       'Top-grade gypsum board partition systems engineered for durability, fast installation and clean finishes in offices and commercial spaces.',
-    image: '/images/dryw11.webp',
-    alt: 'Aluminium and glass drywall office partition installed by PK Enterprises',
+    image: '/images/hd/svc-drywall.webp',
+    alt: 'Framed glass and board partition wall in a modern dining space',
     features: ['Fire-rated board options', 'Glazed & solid partitions', 'Fast, dust-free installation'],
   },
   {
@@ -15,8 +15,8 @@ export const services = [
     tagline: 'Signature Ceilings',
     description:
       'Designer gypsum board false ceilings with cove lighting, layered profiles and flawless finishing that elevate every interior.',
-    image: '/images/gfalse8.webp',
-    alt: 'Wooden baffle gypsum false ceiling with linear lighting',
+    image: '/images/hd/svc-falseceiling.webp',
+    alt: 'Dark designer ceiling with pendant lighting in a premium interior',
     features: ['Cove & profile lighting', 'Multi-level designs', 'Acoustic-friendly systems'],
   },
   {
@@ -25,8 +25,8 @@ export const services = [
     tagline: 'Plaster of Paris Craft',
     description:
       'Intricate POP mouldings, curves and decorative ceiling work shaped with precision for residences and premium interiors.',
-    image: '/images/gpop11.webp',
-    alt: 'Layered gypsum POP ceiling with recessed spotlights',
+    image: '/images/hd/svc-pop.webp',
+    alt: 'Elegant living room with decorative wall mouldings and chandelier',
     features: ['Custom mouldings', 'Curved & layered forms', 'Seamless finishing'],
   },
   {
@@ -35,8 +35,8 @@ export const services = [
     tagline: 'Grid, Metal & Decorative',
     description:
       'Complete ceiling work — grid, PVC, wooden, metal and acrylic systems — designed and installed for every kind of space.',
-    image: '/images/gb5.webp',
-    alt: 'Designer tray ceiling with cove lighting in a corridor',
+    image: '/images/hd/svc-ceiling.webp',
+    alt: 'Modern office corridor with linear ceiling lighting',
     features: ['Grid & T-bar ceilings', 'Wooden & metal finishes', 'Lighting integration'],
   },
   {
@@ -45,8 +45,8 @@ export const services = [
     tagline: 'End-to-End Interiors',
     description:
       'End-to-end interior execution — from design and procurement to installation — across residential, corporate and social spaces.',
-    image: '/images/gfalse13.webp',
-    alt: 'Warm living room interior with wooden strip ceiling',
+    image: '/images/hd/svc-interior.webp',
+    alt: 'Open-plan living and kitchen interior with wood feature wall',
     features: ['Design to installation', 'Residential & corporate', 'Turnkey delivery'],
   },
   {
@@ -55,8 +55,8 @@ export const services = [
     tagline: 'Statement Details',
     description:
       'Statement ceilings, jali panels, feature walls and bespoke decorative elements that give a space its identity.',
-    image: '/images/gb7.webp',
-    alt: 'Star-shaped decorative ceiling fixture with brass detailing',
+    image: '/images/hd/svc-decorative.webp',
+    alt: 'Living room styled with rattan pendant lights and indoor plants',
     features: ['Designer fixtures', 'Jali & lattice panels', 'Feature ceilings'],
   },
 ];
