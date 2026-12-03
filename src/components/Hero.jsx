@@ -72,8 +72,8 @@ export default function Hero() {
           </motion.div>
         ))}
       </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-r from-charcoal/90 via-charcoal/60 to-charcoal/25" />
-      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-charcoal/25" />
+      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-charcoal/15 md:bg-gradient-to-r md:from-charcoal/90 md:via-charcoal/60 md:to-charcoal/25" />
+      <div className="absolute inset-0 hidden bg-gradient-to-t from-charcoal/75 via-transparent to-charcoal/25 md:block" />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-28 pt-36 sm:px-8">
         <motion.p
