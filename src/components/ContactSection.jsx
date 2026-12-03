@@ -8,7 +8,7 @@ export default function ContactSection() {
     <section className="relative overflow-hidden bg-charcoal py-20 lg:py-28">
       <div className="absolute inset-0">
         <img
-          src="/images/gfalse9.webp"
+          src="/images/hd/cta-bg.webp"
           alt=""
           className="h-full w-full object-cover opacity-25"
           loading="lazy"

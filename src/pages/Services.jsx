@@ -12,7 +12,7 @@ export default function Services() {
       <PageHero
         eyebrow="Our Services"
         title="Dry Construction, Done Beautifully"
-        image="/images/gfalse4.webp"
+        image="/images/hd/hero-services.webp"
         crumb="Services"
       />
 

@@ -10,7 +10,7 @@ export default function Projects() {
       <PageHero
         eyebrow="Our Work"
         title="Projects We're Proud Of"
-        image="/images/gb9.webp"
+        image="/images/hd/hero-projects.webp"
         crumb="Projects"
       />
 

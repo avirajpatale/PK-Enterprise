@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
-const outDir = path.join(root, '..', '.screenshots');
+const outDir = path.join(root, '..', '..', '.screenshots');
 await mkdir(outDir, { recursive: true });
 
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
