@@ -17,8 +17,8 @@ export default function Footer() {
   return (
     <footer className="bg-charcoal-deep text-white/70">
       <div className="mx-auto max-w-7xl px-5 pb-24 pt-16 sm:px-8 sm:pb-10 lg:pt-20">
-        <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
+        <div className="grid grid-cols-2 gap-x-8 gap-y-12 lg:grid-cols-12 lg:gap-12">
+          <div className="col-span-2 lg:col-span-4">
             <Link to="/" className="flex items-center gap-3">
               <span className="flex h-10 w-10 items-center justify-center bg-copper font-display text-lg font-extrabold text-white">
                 PK
@@ -102,7 +102,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="lg:col-span-3">
+          <div className="col-span-2 lg:col-span-3">
             <h3 className="font-display text-sm font-bold tracking-[0.18em] text-white">
               GET IN TOUCH
             </h3>
